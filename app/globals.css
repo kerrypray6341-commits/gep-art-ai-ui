@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0b0b0f;
+  --card: #141420;
+  --rose: #ff4dac;
+  --bubble: #ffd7ec;
+}
+
+html, body {
+  height: 100%;
+  background: var(--bg);
+  color: white;
+}
+
+* { box-sizing: border-box; }
+
+.btn {
+  @apply px-4 py-2 rounded-2xl font-medium shadow-soft transition;
+  background: var(--rose);
+  color: black;
+}
+.btn:disabled { @apply opacity-60 cursor-not-allowed; }
+
+.card {
+  @apply rounded-2xl p-4 md:p-6 shadow-soft;
+  background: var(--card);
+}
+
+.input {
+  @apply w-full rounded-xl p-3 bg-black/40 border border-white/10 outline-none;
+}
+
+.label {
+  @apply text-sm text-white/70 mb-1 block;
+}
